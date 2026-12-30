@@ -7,6 +7,7 @@ const services=[
 ['⌘','Systems biology','زیست‌شناسی سامانه‌ای','WGCNA, GSEA, functional enrichment, PPI and regulatory networks.','WGCNA، GSEA، غنی‌سازی، شبکه پروتئینی و تنظیمی.','Networks · pathways'],
 ['◉','Single-cell analysis','تحلیل تک‌سلولی','Cell annotation, integration audits, pseudobulk analysis and cell communication.','حاشیه‌نویسی سلول، ادغام، pseudobulk و ارتباط سلولی.','QC · clusters · signatures'],
 ['▥','Meta-analysis','فراتحلیل','Effect-size synthesis, heterogeneity, sensitivity checks and multi-cohort validation.','ترکیب اندازه اثر، ناهمگنی، حساسیت و اعتبارسنجی چندکوهورتی.','Forest · sensitivity'],
+['◈','Feature selection & machine learning','انتخاب ویژگی و یادگیری ماشین','GA, PSO, ACO, ANOVA, mutual information, L1 and RFE; fold-aware model evaluation and subset stability.','GA، PSO، ACO، ANOVA، اطلاعات متقابل، L1 و RFE؛ اعتبارسنجی مدل و پایداری انتخاب.','GA · PSO · ACO · RFE'],
 ['◎','Biomarker evaluation','ارزیابی نشانگرها','Leakage-aware feature selection, ROC/AUC, model validation and interpretation.','انتخاب ویژگی بدون نشت داده، ROC/AUC و تفسیر مدل.','Metrics · ranked features'],
 ['⟐','Multi-cohort integration','ادغام چندکوهورتی','Dataset harmonization, batch-effect assessment and molecular evidence integration.','هماهنگ‌سازی داده، بررسی اثر بچ و ادغام شواهد مولکولی.','Harmonized matrices'],
 ['{ }','R & Python workflows','گردش کار R و Python','Modular scientific pipelines, troubleshooting, documented automation and reporting.','پایپ‌لاین علمی ماژولار، رفع اشکال، خودکارسازی و گزارش.','Scripts · README'],
