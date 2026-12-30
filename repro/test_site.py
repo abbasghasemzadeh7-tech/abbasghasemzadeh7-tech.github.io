@@ -1,8 +1,9 @@
 from pathlib import Path
+import os
 from playwright.sync_api import sync_playwright
 site=Path(__file__).resolve().parents[1]
 with sync_playwright() as p:
- b=p.chromium.launch(executable_path='/usr/bin/chromium', args=['--no-sandbox'])
+ b=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_EXECUTABLE'), args=['--no-sandbox'])
  page=b.new_page(viewport={'width':1440,'height':1000},accept_downloads=True)
  errors=[];page.on('pageerror',lambda e: errors.append(str(e)))
  page.goto((site/'index.html').as_uri());page.wait_for_selector('.chart-card')
